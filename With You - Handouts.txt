@@ -1,1 +1,259 @@
-"""""uploading"""""
+📁 With You - Handouts   [2,977 files · 364 folders · ~7.0 GB]
+│
+├── 📄 ROOT LOOSE FILES (≈100)
+│   ├── 05rene.pdf · 10.1.1.11.1820.pdf · 100MoralStories.pdf · 22. CSE.pdf · 26. C&C.pdf
+│   ├── 64-ia-32-architectures-software-developer-vol-2a-manual.pdf · …-vol-2b-manual.pdf
+│   ├── Barry B Brey Book in Micro Processors.pdf · i8088.pdf · libc.pdf · OMF_v1.1.pdf
+│   ├── Ch22.pdf · Chapter14.pdf · Divide and Conquer.pdf · IR06AlgoVarLCS.pdf · pseudo.pdf
+│   ├── Deitel - Internet & World Wide Web - How to Program 2e (2001).pdf
+│   ├── Head_First_Java_Second_Edition.pdf · javabook  - Herbert.pdf · javaeetutorial5.pdf
+│   ├── java8inaction.pdf · java8-stream-api-guide.pdf · lambdas.pdf · Lambdas-Streams--Beyond-the-Basics.pdf
+│   ├── Hibernate-Tutorial.pdf · JDBC-Tutorial.pdf · O'Reilly - Java.NIO.pdf · wrapper.pdf
+│   ├── Robert Sedgewick - An Introduction to the Analysis of Algorithms, 2nd Ed (1).pdf
+│   ├── The Practice of Programming by Brian W. Kernighan and Rob Pike.pdf · python_book_01.pdf
+│   ├── Janine_M_Benyus_Biomimicry_Innovation_In.pdf · manual_en.pdf · hashing mcq.pdf
+│   ├── MIT6_042JF10_chap04 Maths for Computer Science.pdf · Tutorial_Pseudocode.pdf
+│   ├── primalityproving.pdf · Primes and Greatest Common Divisors.pdf · primesdigits.pdf
+│   ├── ralfs_divby3.pdf · S0025-5718-98-00928-4.pdf
+│   ├── 📝 1.docx · 2.docx · 3.docx · 4.docx · C Language_TCD_Students Material.docx
+│   ├── 📝 INTERVIEW EXPERIENCE by vino.docx · quora goog.docx · swetha honeywell.docx
+│   ├── 📝 13Backtracking.doc · GodBmodelqp.doc · kiranQuestions.doc · notes on heapsort.doc
+│   ├── 📝 Petyr_Staev-Heapsort.doc · psr check list.doc · Questions.doc · Solutions.doc
+│   ├── 📝 Puzzles and 'C' Questions Asked in Interviews.doc
+│   ├── 📊 arrays safe.ppt · bootsess v2.pptx · dijksta.pptx · Storage Classes Memory Map Diagram.ppt
+│   ├── 📊 To Students Arrays 8Q and Tile Game Slides.ppt · stack frame implementation.xls / .xlsx
+│   ├── 🖼️ APJ 1.jpg · spinning-girl-clean-animated-nudgebmp.gif
+│   ├── 🌐 26, Placement Papers with Answers – Cosmolore.html · HeapSort Example.html
+│   ├── 🌐 The compiler, assembler, linker, loader and process address space tutorial … .html
+│   └── ⚠️ TEMP/LOCK: ~$4.docx · ~$bootsess v2.pptx · ~$dBmodelqp.doc · ~$dijksta.pptx ·
+│         ~$estions.doc · ~$etha honeywell.docx · ~$lutions.doc · ~$ora goog.docx ·
+│         ~$r check list.doc · ~$Storage Classes Memory Map Diagram.ppt ·
+│         ~$TERVIEW EXPERIENCE by vino.docx · ~$zzles and 'C' Questions…doc ·
+│         ~WRL0001.tmp · ~WRL0117.tmp
+│
+├── 📁 6-042j-fall-2010   [488 files · 28 MB]  🎓 MIT OCW "Mathematics for Computer Science" offline mirror
+│   ├── imsmanifest.xml
+│   └── 📁 6-042j-fall-2010\ (ReadMe.txt, START.htm)
+│       ├── 📁 common\  → 🌐 website assets: 148 png · 127 xml · 34 gif · 14 css · 13 js · 7 jpg ·
+│       │      3 ttf · 3 svg · 3 woff · 3 eot · 2 cur · 1 psd  (images, jsp, scripts, search, styles, webfonts)
+│       └── 📁 contents\   ← 91 PDFs + index pages
+│           ├── 📁 assignments\  MIT6_042JF10_assn01…assn12.pdf  (+ index.htm)
+│           ├── 📁 exams\        final / final_2004/2006/2008 (+ _sol) · midterm (+ _sol) · mid_practice (+ _sol)
+│           ├── 📁 readings\     MIT6_042JF10_chap01…chap20.pdf + MIT6_042JF10_notes.pdf
+│           ├── 📁 recitations\  MIT6_042JF10_rec01…rec##  (+ _sol)
+│           ├── 📁 calendar\ · 📁 Syllabus\
+│           └── 📁 video-lectures\  lecture-1 … lecture-25 (each its own folder of page assets)
+│
+├── 📁 Borland C++ v4.5   [287 files · 35 MB]  💿 26-diskette install set (legacy compiler)
+│   ├── 📁 DISK1\  → DISK1.DSK · FILELIST.PAK · HLP_OWL.CA2 · INSTALL.EXE/.INI/.TXT · INSTRUN.EXE ·
+│   │              INSTXTRA.PAK · README.TXT · STYLESHT.PAK · UNPAQ.EXE
+│   └── 📁 DISK2 … DISK26\   → composition: 242 .PAK · 26 .DSK · 5 .CA1 · 5 .CA2 · 3 .EXE · 2 .TXT ·
+│                              .CA3 · .CA4 · .CA5 · .INI   (compressed installer archives)
+│
+├── 📁 C   [78 files · 672 MB]  ⚠️ mostly video tutorials + saved web pages
+│   ├── 📄 C For Dummies 2nd Edition.pdf
+│   ├── 🌐 BIOS Data Area - BIOS Central.htm   ├── 🌐 Solutions to the 8-Queens Problem.htm
+│   ├── 📁 array\        🎬 6 mp4 (Intro to Arrays, 1D/2D arrays, Objective-C L1)
+│   ├── 📁 functions\    🎬 C Tutorial 100 - malloc Function Example.mp4
+│   ├── 📁 general\      🎬 9 mp4 (C syntax, data types, strings, conditionals, RNG…)
+│   ├── 📁 pointers\     🎬 11 mp4 + Chapter 1.htm + SE2S-2006-Pointers_4up.pdf (+ Chapter 1_files\ assets)
+│   ├── 📁 sorting\      🎬 5 (Insertion/Merge/Quicksort, .flv + mp4)
+│   ├── 📁 typedef\      🎬 2 mp4 (typedef training)
+│   ├── 📁 books\        📄 Chapter9.pdf
+│   ├── 📁 BIOS Data Area - BIOS Central_files\   🌐 33 cache assets (js/jpg/gif/css/htm)
+│   └── 📁 Solutions to the 8-Queens Problem_files\   🌐 3 cache assets
+│
+├── 📁 FM Books collection   [113 files · 974 MB]  📚 largest e-book set
+│   ├── 📄 Basic C# Programming Study Guide.pdf · CS6202 Notes.pdf ·
+│   │      Data Structures_ A Pseudocode Approach with C (1).pdf · Problem_Solving_…Using_C#_(2018).pdf
+│   ├── 📁 C\        Kochan - ProgramminginC.pdf · Let_Us_C_-_Yashwant_Kanetkar.pdf · The C Programming Language.pdf
+│   ├── 📁 C++\      36 titles (Stroustrup C++ PL/D&E, Deitel, Effective STL, Thinking in C++ v1/2,
+│   │   │             C++ Complete Reference, Game Programming, Wrox Professional C++, …)
+│   │   └── 📁 C++ SPECIFICATIONS\  4 (Style Guidelines, TR18015, n2135 draft, ISO/IEC 14882-2003)
+│   ├── 📁 Computer network\  8 (Kurose & Ross, Forouzan, Tanenbaum-style, CCENT/ICND1, Peterson)
+│   ├── 📁 Cryptography & Network Security\  Internet Security (Rhee) · Security in Computing (Pfleeger)
+│   ├── 📁 dbms\     dbms_tutorial.pdf
+│   ├── 📁 DS with c++\  16 (Knuth TAOCP v1/v2, Aho, Weiss, Samanta, Skiena, CLRS, Levitin, C++ Primer…)
+│   ├── 📁 java books\  9 (Head First Java 2e, Complete Reference 5th, JH2P-9th, java basics.docx…)
+│   ├── 📁 OS\       11 (Silberschatz 9th/10th, Tanenbaum MOS & Design/Impl, APUE-3rd, OSTEP, Bach UNIX…)
+│   └── 📁 Python\   13 (byte-of-python, django, LPTHW, Deitel, Regular-Expressions…) +
+│         📁 List of Unicode characters … _files\  (8 cache: png/php) + 2 loose .png/.svg.png + .html
+│
+├── 📁 Interview_Questions_Database   [373 files · 163 MB]  ⭐⭐ CORE company-wise question bank
+│   ├── 📄 root: core companies - ECE,EEE,EIE.docx · data pattern - Interview Questions.docx ·
+│   │      data pattern questions.pdf · Interview questions - syrma.docx · Interview questions smart.docx ·
+│   │      IT Company Details _ Pattern.xlsx · Previous year Programming MCQ Interview Questions.docx ·
+│   │      total data pattern answers.pdf · 📦 Core_Companies…_.zip · Previous_Year_Company_Specific_Questions.zip
+│   ├── 📁 Accenture\   4 pptx (Quant/Reasoning/Technical/Verbal) + 2 slot-analysis pdf + 📦 Previous_Year.zip
+│   ├── 📁 Amphisoft\   Questions - Amphisoft.docx
+│   ├── 📁 Apptivo\     Apptivo Program Questions.pdf · Apptivo Questions.pdf · Apptivo- Questions 2017.docx
+│   ├── 📁 Aptitude Questions\  Apptivo/Chainsys/Lucid pdf + Waffor_Aptitude_test_1/4.PDF
+│   │   ├── 📁 Broadcom\   6 IMG_20181227_*.jpg
+│   │   ├── 📁 Vernalis\   10 WhatsApp Image 2018-10-11 *.jpeg
+│   │   └── 📁 xmplar\     20 Screenshot from 2019-02-26 *.png
+│   ├── 📁 Broadcom - Questions\   6 IMG_20181227_*.jpg
+│   ├── 📁 Chainsys\   7 jpg + 📦 Chainsys_recruitment_papers_2016.zip · Chainsys___Questions_2018.zip
+│   ├── 📁 Clous Assert\   Cloud Asset Questions.pdf
+│   ├── 📁 CTS\   13 (AMCAT Quants/Verbal, Connect sets, CTS PAPER, workbooks 2020, Tech Interview 2018.docx)
+│   │   └── 📁 Cognizant-GenC-Material\   22 topic PDFs (Analogy, Blood Relation, Coding/Decoding,
+│   │          Data Sufficiency, Number System, P&C/Probability, SI/CI, Time&Work, … + ANSWER KEY)
+│   ├── 📁 GoDB\   GoDB.pdf
+│   ├── 📁 Hackwithinfy\   2 xlsx (Drop out / Students list) + 📁 Questions\ 8 Screenshot 2018-07-09 *.png
+│   ├── 📁 Hap solutions\   Sample Questions 2.pdf · Sample Questions.jpg
+│   ├── 📁 HCL\   📦 HCL.zip
+│   ├── 📁 Infosys\   10 (Aptitude/Logical/Verbal docx, Placement Papers 1-5, slot links)
+│   │   └── 📁 Topic Wise Questions - Infosys 2022\   11 PDFs (Coding/Decoding, DI, DS, Syllogism, Quants…)
+│   ├── 📁 Infoview Solutions\   InfoView Questions.docx
+│   ├── 📁 Lucid Imaging\   Lucid Imaging Questions.pdf
+│   ├── 📁 Odessa\   Odessa - 3 programming Questions.docx
+│   ├── 📁 Placement Questions\   📦 TCS_question_and_some_MCQ_+_Solutions___Last_Year.zip
+│   ├── 📁 Ridsys\   Ridsys Question-2017.pdf · Ridsys Questions.pdf
+│   ├── 📁 SMI\   SMI Interview Questions 15-10-2018.docx (+ ~$ temp)
+│   ├── 📁 Solartis\   Solartis Questions.pdf
+│   ├── 📁 Sopra Steria\   Sopra Steria Interview Process 9-10-2018.docx
+│   ├── 📁 TCS\   7 (Six Phrase NQT, TCS Ninja, Aptitude, 📦 TCS Codevita.rar)
+│   │   ├── 📁 TCS 2020 Questions\   13 FACE/NQT slot-analysis PDFs
+│   │   ├── 📁 TCS Digital Questions\   TCS Digital 2022 batch - slot 1 questions.pdf
+│   │   └── 📁 TCS NINJA 2021\   5 TCS-Ninja-1#-09-2021 slot PDFs
+│   ├── 📁 Vernalis\   2 docx + 📁 Infosys\ 2 pdf
+│   ├── 📁 Vuram\   3 docx
+│   ├── 📁 Waffor\   Waffor - Tech Question Paper 1.pdf
+│   ├── 📁 Wipro\   7 (slot analyses, Elite Technical Coding pdf/pptx, 📦 WIPRO.zip)
+│   ├── 📁 Xmplar\   📦 3 zip (Java 2019/2018, questions)
+│   └── 📁 Zoho Questions\   8 (New Doc 2018-03-19 *.pdf, ZOHO que/QA, 📦 null.zip)
+│       ├── 📁 Zoho Sridhar Training Material 2022\   💻 ~150 .c source files + .h + .txt + .bat, by date:
+│       │   ├── 📁 14042022\   ZOHO_Q1…Q20.c  (20 C programs)
+│       │   ├── 📁 15042022\   ADAM/armstrong/harshad/digits/phone-number/reverse/sum .c (21)
+│       │   ├── 📁 15042022Aptitude\   MCQ1_1…MCQ19.c (21)
+│       │   ├── 📁 16042022_aptitude\  mcq1…mcq28 + zoho18-20.c (24)
+│       │   ├── 📁 19042022\   array/pointer/sieve/prime/selection .c + arrcommon.h (18)
+│       │   ├── 📁 20042022\   max-window/alter .c + arrcommon.h
+│       │   │   └── 📁 Aptitude\   compile.bat + mcq1…MCQ21.c + popo.c (22)
+│       │   ├── 📁 21042022\   fibo/nod/sod/sinking-sort/sum-of-3-or-5 .c + arrcommon.h (8)
+│       │   ├── 📁 22042022\   1d/2d static&dynamic, heapsort, palindrome, magic .c + Agenda.txt + arrcommon.h (12)
+│       │   ├── 📁 24042022\   zoho 1.c + 2 jpg + 📦 Aptitude.rar + 📁 Binary Count\ + 📁 String Rotation\ (Problem Description.txt)
+│       │   └── puzzles.txt
+│       └── 📁 Zoho_Skill Rack _Test_Coding_Questions\   Zoho Test 1…9.docx
+│
+├── 📁 Java Seevelets JSP HTML   [13 files · 555 MB]  ☕
+│   └── Apress Pro JSP 2 · DS&Algo in Java 4e · Head First HTML5 (×2) · Head First Java · J2EE/EJB/JDBC/JSP ·
+│       JSP complete reference (×2) · jsp servlets oracle · JSP-Intro · Head First HTML&CSS 2e ·
+│       Head First Servlets & JSP 2e · Murach's Java Servlets & JSP 3e
+│
+├── 📁 Java Specifications   [4 PDFs · 15 MB]
+│   └── Java Language 23 · Java Language Specification - 8 · Java Virtual Machine 23 · JLS Java SE 11
+│
+├── 📁 NCERT Books   [20 files · 638 MB]  🎓 7 pdf (ahelm102-106, feep101/103, lelm401) + 13 zip (class textbooks)
+│
+├── 📁 Number Theory   [16 files · 144 MB]  🔢
+│   └── 250 Problems (Sierpinski) · 9 · AD · algorithms · CSCI398Lecture.ppt · fastexp · fea-gale ·
+│       FLTBasedTests · koshy_-_elementary_number_theory_2e · MIT6_042JF10_notes · Mod-01 Lec-03.flv ·
+│       modular exponentiation · nt_is_hard · Number Theory Intro Read · NumberTheoryApplications · RemaindersFinal
+│
+├── 📁 Objective C   [3 PDFs · 21 MB]   Objective C startup Guide · Kochan · ProgrammingWithObjectiveC
+│
+├── 📁 READ   [25 files · 305 MB]  📚
+│   └── C++ How to Program (Deitel) · C++ Standard · Cisco CCNA 1-4 (×2) · Competitive Programming 3 ·
+│       Cybersecurity-for-dummies · DS&Algo in Java 4e (1) · Data Structures Pseudocode (×2) ·
+│       Burton Elementary Number Theory (×2) · Dynamic Programming for Coding Interviews ·
+│       grokking-algorithms · Guide to Competitive Programming · html/xhtml/css for dummies ·
+│       Java Persistence with Hibernate · Linux_memory_forensics · Networks · Problem Solving in DS&Algo C/C# ·
+│       Puzzles.docx · Rosen Elementary Number Theory · Technical_Interview_Questions_C_Aptitude · Turbo_C_Users_Guide_1987
+│
+├── 📁 Reading Materials   [105 files · 987 MB]  📚 + 💻 placement-drive C solutions
+│   ├── 📄 ~85 PDFs (CLRS/Algorithms-JeffE, ProgrammingPearls2nd, Knuth TAOCP v1, K&R 2e, C++ STL 2e,
+│   │      Deitel Java/C++, Python: byte/HardWay/Notes/Std-Lib, number-theory titles, Forouzan, 8051 micro,
+│   │      Design of Everyday Things ×2, CodeVita season 8/9 sets, TCS NQT slot analyses & MCQ 1-1000,
+│   │      Wipro Elite/NLTH coding, Virtusa Hackathon, Grammar in Use, Magic Squares…)
+│   ├── 📦 Interview_Questions_Database-20220805T014306Z-001.zip · ScienceDirect_articles_*.zip
+│   ├── 📁 Nov-3-CTS\   💻 addSub.c · arr_val_index(.c/_v2.c) · nambiyar_Num.c · robo.c
+│   └── 📁 oct_31_2022_wipro\   💻 16 .c (addLastDigits, countEvenOdd, encodedarray v1/v2, palindrome,
+│          identifyPossibleWords, pinForm, seriesN, string_Addition, weight_of_String…)
+│
+├── 📁 String   [107 files · 190 MB]  💻 string-matching algorithms (source + notes + saved pages)
+│   ├── 💾 BMH.C · BOYMOR.C · KMP.C · KMPTRY.C   ← C implementations
+│   ├── 📄 fermats.docx · 🎬 2 mp4 (KMP pattern matching pt1/2)
+│   ├── 📁 Boyer_-_Moore_Algo\   ppt×4, html×3, bmh.xlsx, 2 mp4 + 📁 *_files\ (gif/png/css/jpg assets)
+│   ├── 📁 kmp\   KMP collection.docx · KMP Preprocess table.xlsx · 2 txt · presentation.pdf · 2 mp4 (tushar kmp)
+│   └── 📁 KMP_algoritm\   3 html + 1 mp4 + 📁 *_files\ (≈50 cache assets: js/gif/png/css/html/json)
+│
+├── 📁 Assignments\C Problems\   💻 4 doc (Problems on Array v1/v2, Strings, Questions to solve.docx)
+│   └── 📁 Basic programs\   C_-_First_Set.doc
+├── 📁 boot camp score list problem\   7 doc (Arrays&strings, Linked List, Numbers&BT — + "to Prabhu" copies)
+├── 📁 check list daywise\   6 doc (check list Day1/Day2, Days3/Days4, day5, day6)
+├── 📁 Day1\   10 (About printf, Bit Twiddling, callbyvalue&ref, Data Types, datatype/typeconv, fflush, flow/loop control, mat_printf&scanf, precedence.pdf)
+├── 📁 Day2\   8 (Array, functions, IO FUNCTIONS, Lvalue/type conversion, Storage classes, variable&Lvalue/Rvalue) + FM reading-material copies
+├── 📁 Day3\   Pointers.docx        ├── 📁 Day4\   Strings in C.doc
+├── 📁 ECE\   🖼️ IP-Header.gif · TCP-Header.jpg · Transport.gif
+├── 📁 FM Notes new\   C / C++ / Data Structures Notes of FINE MIND.docx
+├── 📁 FM Notes (loose) → see "list of problems on all topics" below
+├── 📁 list of problems on all topics\   16 doc (Array, Bitwise, functions, Linked List, Looping, Mini-Projects,
+│      Number Crunching, Patterns, Pointers, Recursive, Simple, Stack & Queue, String, Structures&Union, Tree&Graph, notes)
+├── 📁 Prelim\   10 (Assembly Language, characters set, Generation of computers/PL, intro to c, Literals/Constants/Macros,
+│      Numeral Systems, OPERATOR PRECEDENCE, parts of c, structured programming)
+├── 📁 psrjava mcq\   ll.docx · PP JAVA (1)/(2).docx + 📁 PP JAVA (1)\ (java mcq/quiz docx + Java Quiz by Priya.doc)
+├── 📁 Zoho materials\   💻 11 .c (patterns: diamond/triangle/dna/spiral, array partition/merge, permutation,
+│      kth smallest/largest, even-element removal) + 11 docx/pdf (ZOHO questions/answers, practice, MCQ)
+│
+├── 📁 HeapSort Example_files\          🌐 28 saved-webpage cache assets
+├── 📁 26, … Cosmolore_files\           🌐 33 saved-webpage cache assets
+├── 📁 The compiler, assembler, linker … _files\   🌐 16 saved-webpage cache assets
+│
+└── 📁 to Students   [1,064 files · 2.20 GB]  🟥 LARGEST
+    ├── 📄 books/docs (root): 10Hashing.pdf · AlgorithmsNotesForProfessionals.pdf · CNotesForProfessionals.pdf ·
+    │      CAptitudeBook.pdf · bits-handout.pdf · C programming.pdf · CYBER SECURITY (R18A0521).pdf ·
+    │      Data_Structures_and_Algorithms_Narasimha.pdf · principles of compiler design.pdf ·
+    │      Intro to Machine Learning with Python.pdf · SQL BASICS AND ADVANCED.pdf · top-50-oops-interview-questions.pdf ·
+    │      The_Full_Stack_Developer.pdf · full-stack.pdf · full stack web development roadmap (1).pdf ·
+    │      Agile-for-Dummies.pdf · The Invisible Gorilla.pdf · Body Language Definitive Book (Pease).pdf · … (≈40 more)
+    │   ├── 💻 array_partiotion_merge.c
+    │   ├── ⚙️ codeblocks-17.12 / 20.03 mingw-setup.exe · DOSBox0.74-win32-installer (1).exe · netbeans-11.1-bin.zip
+    │   ├── 🎬 5.mp4 · Selective Attention Test.mp4    🌐 C++ Nested Class.html · Colours.htm · How many primes are there.htm
+    │   ├── 🖼️ ≈30 WhatsApp Image 2024-11-30 *.jpeg · Screenshot 2024-12-02 *.png · AlbumArt*.jpg · Folder.jpg
+    │   ├── 🗃️ network demo.pcapng · desktop.ini · 📦 fwfwdprogramszoho.zip · mount insructions.zip · TurboC++.rar ·
+    │   │      The Definitive Book Of Body Language.zip · The Nonverbal Dictionary…zip
+    │   ├── 📝 Zoho* (10+ docx/pdf), TCS Slot docx, codevita_round_2_2023.docx, INTERVIEW EXPERIENCE…docx
+    │   └── ⚠️ TEMP/LOCK: ~$ebra Puzzles.docx · ~$estions.doc · ~$finition numbers.doc · ~$ho Questions….docx ·
+    │         ~$janani.docx · ~$zzles and 'C' Questions…doc
+    ├── 📁 Allan Pease\   24 PDFs/docs (self-help & misc: Body Language, Monk Who Sold His Ferrari, Alchemist,
+    │      Godfather, Men Are From Mars, Jonathan Livingston Seagull, CLRS Intro to Algorithms, recipes…)
+    │      + Allan pease books list.txt + 📦 …TORRENTZAP.torrent
+    │   └── 📁 The Secret Audiobook - Rhonda Byrne\  🎵 [Disc 1-4]\ → 102 .mp3 tracks total
+    ├── 📁 C Problems- to solve\   3 doc (Problems on Array v2/Strings) + 📁 Basic programs\ C_-_First_Set.doc
+    ├── 📁 Chronicles Single Doc - FM notes\   C++ Notes.docx · FINDMIND Chronicles.doc (+ ~$ temp + 3 ~WRL*.tmp)
+    ├── 📁 NOTES n PPt\   7 (Array/functions/Lvalue/memory-map FM material .doc, ASCII Table.pdf, Arrays 8Q Slides.ppt)
+    ├── 📁 to study books\   45 PDFs (Knuth TAOCP v1/v2/v4 + fascicles + mmix, Cracking the Coding Interview 4e,
+    │   │      Intel/8086 manuals, K&R, Weiss, Programming Pearls, Shakuntala Devi puzzles, head_first_c, LLM intro…)
+    │   └── 📁 Puzzles\   More Puzzles / Puzzles to Puzzle You / The Book of Numbers.pdf
+    ├── 📁 DOSBox-0.74\   🕹️ DOSBox.exe · 5 .bat · SDL.dll · SDL_net.dll · uninstall.exe · std*.txt
+    │   ├── 📁 Documentation\   AUTHORS/COPYING/INSTALL/NEWS/README/THANKS.txt
+    │   └── 📁 Video Codec\   Video Instructions.txt · zmbv.dll · zmbv.inf
+    ├── 📁 TurboC++\   🕹️ DOS Turbo C++ 3 IDE (TC_DOS.exe + manifest, SDL.dll, mapper-0.74.map, tcdos.conf, .url)
+    │   ├── 📁 capture\   tc_000.wav
+    │   ├── 📁 Documentation\   ReadME.htm · Readme1.txt + 📁 ReadME_files\ (xml/htm/wmf/thmx assets)
+    │   ├── 📁 Video Codec\   Video Instructions.txt · zmbv.dll · zmbv.inf
+    │   └── 📁 Disk\   FUNOVRLD.CPP · INDIA.DAT · TR.EXE
+    │       └── 📁 TurboC3\   INDIA.DAT
+    │           ├── 📁 BIN\   ~45 (TC.EXE, TCC.EXE, CPP.EXE, MAKE.EXE, TLINK.EXE, TLIB.EXE, GREP.COM, …
+    │           │   │            + .DSK demos: QUEENS/BIOMED/KRISH/PSNA/RAINDROP/ADD…, .TXT, TCHELP.TCH, TCDEF.DPR)
+    │           │   └── 📁 BGI\   graphics drivers/fonts: ATT/CGA/EGAVGA/HERC/IBM8514/PC3270 .BGI ·
+    │           │          BOLD/EURO/GOTH/LCOM/LITT/SANS/SCRI/SIMP/TRIP/TSCR .CHR · BGIDEMO.C · BGIOBJ.EXE
+    │           ├── 📁 CLASSLIB\
+    │           │   ├── 📁 INCLUDE\   41 .H (ARRAY, BAG, BTREE, DEQUE, DICT, HASHTBL, LIST, QUEUE, SET, STACK, STRNG, TIMER…)
+    │           │   ├── 📁 LIB\   TCLASDBS.LIB · TCLASSS.LIB
+    │           │   ├── 📁 OBJS\ DL/DS/L/S\   BIDS*.PRJ · TCLAS*.PRJ (8 project files)
+    │           │   └── 📁 SOURCE\   26 .CPP (ARRAY, BTREE(+INN/LFN), DBLLIST, DEQUE, DICT, HASHTBL, LIST, STACK, STRNG, TIMER…)
+    │           ├── 📁 DOC\   ANSI/BASM/CLASSLIB/UTIL/HELPME!.DOC · BRIEF/CMACROS/DEFAULTS/DOSEDIT/EPSILON.TEM
+    │           ├── 📁 INCLUDE\   ~55 .H standard headers (stdio, stdlib, string, math, conio, dos, graphics, iostream…)
+    │           │   └── 📁 SYS\   STAT.H · TIMEB.H · TYPES.H
+    │           ├── 📁 LIB\   ~35 (C0*.OBJ startup, CC/CH/CL/CM/CS.LIB, MATH*.LIB, GRAPHICS.LIB, EMU/FP87.LIB,
+    │           │              OVERLAY.LIB, WILDARGS.OBJ, PRIYA.LIB/.LST, FUNCLIST.LST)
+    │           └── 📁 SOURCE\
+    ├── 📁 Cambridge\   📖 CALD3 dictionary application
+    │   ├── ⚙️ autorun.exe/.inf · setup.exe · ReadMePC.rtf  + 📁 QUICKfind\ qf_setup.exe
+    │   └── 📁 cald3.data\   ⚠️ 447 machine-generated index files in ~150 nested .skn folders
+    │          (110 .dat · 98 .cft · 84 .tda · 45 .cmap · 45 .cset · 28 .lc · 8 .tdz · 8 .cff · 6 .cfw ·
+    │           6 .cfi · 3 .kbd · 3 .rws · 3 .multi) — as.skn / fs.skn / st.skn / pict.skn / sound.skn / study_pages.skn trees
+    ├── 📁 C++ Nested Class_files\   🌐 cplusplus.css
+    ├── 📁 Colours_files\   🌐 note.gif
+    └── 📁 How many primes are there_files\   🌐 17 cache assets (gif/png/css)
